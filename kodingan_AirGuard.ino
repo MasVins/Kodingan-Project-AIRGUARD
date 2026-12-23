@@ -1,6 +1,6 @@
 // Monitor DHT11 + MQ-2 + Sharp GP2Y1010AU0F dengan OLED I2C (SSD1306 128x64)
 // + Indikator kualitas udara (LED hijau/kuning/merah) + Buzzer
-//
+//          Sekarang ada di akun kedua 
 // Wiring:
 //   DHT11  : DATA -> D3, VCC -> 5V, GND -> GND
 //   MQ-2   : AOUT -> A0, DOUT -> D2, VCC -> 5V, GND -> GND
